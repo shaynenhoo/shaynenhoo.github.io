@@ -1,61 +1,82 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#101828">
-  <title>部署测试 | Hello World</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0; min-height: 100vh; display: grid; place-items: center;
-      padding: 24px; background: #101828; color: #f8fafc;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    }
-    main {
-      width: 100%; max-width: 540px; padding: clamp(24px, 6vw, 48px);
-      border: 1px solid #344054; border-radius: 24px; background: #1d2939;
-      box-shadow: 0 24px 80px #0004;
-    }
-    .status { display: inline-flex; align-items: center; gap: 9px; color: #86efac; font-size: 14px; }
-    .dot { width: 9px; height: 9px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 14px #4ade8070; }
-    h1 { margin: 24px 0 8px; font-size: clamp(36px, 8vw, 56px); letter-spacing: -2px; }
-    p { color: #cbd5e1; line-height: 1.7; }
-    dl { margin: 28px 0; padding: 18px; border-radius: 12px; background: #101828; font-size: 13px; }
-    dt { color: #94a3b8; margin-bottom: 6px; }
-    dd { margin: 0 0 16px; overflow-wrap: anywhere; }
-    dd:last-child { margin-bottom: 0; }
-    button { width: 100%; padding: 14px; border: 0; border-radius: 10px; background: #a3e635; color: #17230a; font: inherit; font-weight: 700; cursor: pointer; }
-    button:hover { background: #bef264; }
-    button:focus-visible { outline: 3px solid white; outline-offset: 4px; }
-    #result { min-height: 24px; margin: 14px 0 0; text-align: center; font-size: 14px; }
-    footer { margin-top: 28px; color: #94a3b8; font-size: 11px; letter-spacing: 2px; }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8f7f3">
+  <meta name="description" content="材质书房是一座新能源汽车 CMF 设计图书馆，收藏色彩、材料与工艺研究、座舱作品与设计师手记。">
+  <title>材质书房 · CMF 设计图书馆</title>
+  <link rel="icon" href="./images/brand.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./library.css">
+  <script id="catalog-data" type="application/json">{"books":[{"id":"设计师手记/以材质为语言","title":"以材质为语言","categories":["设计师手记"],"category":"设计师手记","url":"posts/%E8%AE%BE%E8%AE%A1%E5%B8%88%E6%89%8B%E8%AE%B0/%E4%BB%A5%E6%9D%90%E8%B4%A8%E4%B8%BA%E8%AF%AD%E8%A8%80/","subtitle":"Material Narratives","englishTitle":"Material Narratives","description":"关于这间书房，以及我观察色彩、触感与座舱的方式。","author":"材质书房","date":"2026-11-26","tags":["个人简介","CMF","设计方法"],"order":1,"color":"#70323e","cover":"images/book-1.webp"},{"id":"设计作品/赤陶之境","title":"赤陶之境","categories":["设计作品"],"category":"设计作品","url":"posts/%E8%AE%BE%E8%AE%A1%E4%BD%9C%E5%93%81/%E8%B5%A4%E9%99%B6%E4%B9%8B%E5%A2%83/","subtitle":"Terracotta Interior","englishTitle":"Terracotta Interior","description":"一套以赤陶、暖灰与烟褐构成的电动车座舱 CMF 概念提案。","author":"材质书房","date":"2026-11-18","tags":["概念作品","座舱配色","赤陶色"],"order":2,"color":"#dfc8a6","cover":"images/book-2.webp"},{"id":"材料研究/织物/再生织物档案","title":"再生织物档案","categories":["材料研究","织物"],"category":"材料研究","url":"posts/%E6%9D%90%E6%96%99%E7%A0%94%E7%A9%B6/%E7%BB%87%E7%89%A9/%E5%86%8D%E7%94%9F%E7%BB%87%E7%89%A9%E6%A1%A3%E6%A1%88/","subtitle":"Recycled Textiles","englishTitle":"Recycled Textiles","description":"用来源、纱线与织纹三组问题，读一块座椅面料样片。","author":"材质书房","date":"2026-11-09","tags":["再生纤维","织物","座椅面料"],"order":3,"color":"#545e48","cover":"images/book-3.webp"},{"id":"工艺实验/金属的表情","title":"金属的表情","categories":["工艺实验"],"category":"工艺实验","url":"posts/%E5%B7%A5%E8%89%BA%E5%AE%9E%E9%AA%8C/%E9%87%91%E5%B1%9E%E7%9A%84%E8%A1%A8%E6%83%85/","subtitle":"Metal Finishes","englishTitle":"Metal Finishes","description":"从拉丝方向和反光轮廓出发，设计一组金属饰件对比样。","author":"材质书房","date":"2026-10-28","tags":["金属饰面","拉丝","打样"],"order":4,"color":"#d2d0c6","cover":"images/book-4.webp"},{"id":"设计师手记/光线观察簿","title":"光线观察簿","categories":["设计师手记"],"category":"设计师手记","url":"posts/%E8%AE%BE%E8%AE%A1%E5%B8%88%E6%89%8B%E8%AE%B0/%E5%85%89%E7%BA%BF%E8%A7%82%E5%AF%9F%E7%B0%BF/","subtitle":"Light Journal","englishTitle":"Light Journal","description":"给同一组样片换三个光位，记录光怎样改变座舱里的颜色关系。","author":"材质书房","date":"2026-10-17","tags":["设计观察","光照","样片记录"],"order":5,"color":"#a77c42","cover":"images/book-5.webp"},{"id":"设计作品/雾岸座舱","title":"雾岸座舱","categories":["设计作品"],"category":"设计作品","url":"posts/%E8%AE%BE%E8%AE%A1%E4%BD%9C%E5%93%81/%E9%9B%BE%E5%B2%B8%E5%BA%A7%E8%88%B1/","subtitle":"Misty Shore","englishTitle":"Misty Shore","description":"为清晨出发的旅程构想一套灰蓝色、雾白与浅砂色的座舱。","author":"材质书房","date":"2026-10-03","tags":["概念作品","灰蓝色","座舱配色"],"order":6,"color":"#536976","cover":"images/book-6.webp"},{"id":"材料研究/软木触感笔记","title":"软木触感笔记","categories":["材料研究"],"category":"材料研究","url":"posts/%E6%9D%90%E6%96%99%E7%A0%94%E7%A9%B6/%E8%BD%AF%E6%9C%A8%E8%A7%A6%E6%84%9F%E7%AC%94%E8%AE%B0/","subtitle":"Cork Studies","englishTitle":"Cork Studies","description":"观察天然颗粒、封闭涂层与收边方式，讨论软木在小饰件上的应用。","author":"材质书房","date":"2026-09-21","tags":["软木","触感","内饰饰件"],"order":7,"color":"#dfc9a1","cover":"images/book-7.webp"},{"id":"工艺实验/绗缝的尺度","title":"绗缝的尺度","categories":["工艺实验"],"category":"工艺实验","url":"posts/%E5%B7%A5%E8%89%BA%E5%AE%9E%E9%AA%8C/%E7%BB%97%E7%BC%9D%E7%9A%84%E5%B0%BA%E5%BA%A6/","subtitle":"Quilting Rhythms","englishTitle":"Quilting Rhythms","description":"让针距、线迹和填充起伏各自可见，设计一组座椅绗缝对比样。","author":"材质书房","date":"2026-09-06","tags":["绗缝","座椅工艺","比例"],"order":8,"color":"#59434d","cover":"images/book-8.webp"}],"categories":[{"path":"设计师手记","name":"设计师手记","count":2},{"path":"设计作品","name":"设计作品","count":2},{"path":"材料研究","name":"材料研究","count":2},{"path":"材料研究/织物","name":"织物","count":1},{"path":"工艺实验","name":"工艺实验","count":2}],"boards":{"dateBasis":"按文章发布日期排序，节点间距不代表时长。日期保留原文精度。","styles":[{"id":"S01","name":"线向·节律","english":"Linear Rhythm","color":"#885260","definition":"让重复线迹的走向或间距成为表面的主要图形。","features":["平行或交叉的细线成组重复","换向或改变间距后，纹面的节奏随之改变"],"keywords":["线距渐密","明暗交界","纹向","斜向亮带"],"recordIds":["工艺实验/绗缝的尺度","工艺实验/金属的表情"],"firstDate":"2026-09-06"},{"id":"S02","name":"肌理·露层","english":"Exposed Structure","color":"#657254","definition":"在样片边缘打开表面，露出颗粒、纱线或支撑层。","features":["表层与剖面或反面同时入画","边缘显出大面上不易辨认的构造"],"keywords":["边缘露层","颗粒断面","纹向"],"recordIds":["材料研究/软木触感笔记","材料研究/织物/再生织物档案"],"firstDate":"2026-09-21"},{"id":"S03","name":"色域·分层","english":"Layered Fields","color":"#9b6749","definition":"以相邻的成片色域组织明度和冷暖，交界处保留材质差异。","features":["连续色面之间有清楚的交界","相邻部位的明度或冷暖形成层次"],"keywords":["水平分色","冷灰叠层","暖色并置","明暗交界","边缘露层"],"recordIds":["设计作品/雾岸座舱","设计师手记/光线观察簿","设计作品/赤陶之境"],"firstDate":"2026-10-03"}],"records":[{"id":"工艺实验/绗缝的尺度","title":"绗缝的尺度","url":"posts/%E5%B7%A5%E8%89%BA%E5%AE%9E%E9%AA%8C/%E7%BB%97%E7%BC%9D%E7%9A%84%E5%B0%BA%E5%BA%A6/","category":"工艺实验","date":"2026-09-06","dateLabel":"2026.09.06","precision":"day","styleId":"S01","image":"content-files/%E5%B7%A5%E8%89%BA%E5%AE%9E%E9%AA%8C/%E6%A0%B7%E7%89%87/%E7%BB%97%E7%BC%9D%E9%97%B4%E8%B7%9D.webp","alt":"三块绗缝间距不同的深紫色面料试样","reason":"三块同色样片改变菱格间距，可以沿针线数出疏密变化。","imageType":"绗缝试样示意","source":"ImageGen · 本站示例","features":["酒红菱格从左到右收窄，同一宽度内出现更多交点。","缝线压入的位置偏暗，格内隆起的两侧呈现浅亮面。"],"keywords":["线距渐密","明暗交界"]},{"id":"材料研究/软木触感笔记","title":"软木触感笔记","url":"posts/%E6%9D%90%E6%96%99%E7%A0%94%E7%A9%B6/%E8%BD%AF%E6%9C%A8%E8%A7%A6%E6%84%9F%E7%AC%94%E8%AE%B0/","category":"材料研究","date":"2026-09-21","dateLabel":"2026.09.21","precision":"day","styleId":"S02","image":"content-files/%E6%9D%90%E6%96%99%E7%A0%94%E7%A9%B6/%E6%A0%B7%E7%89%87/%E8%BD%AF%E6%9C%A8%E6%88%AA%E9%9D%A2.webp","alt":"薄软木卷材与饰板截面样件","reason":"卷材与弯折件并置，颗粒层在饰板切口处仍可追踪。","imageType":"饰板截面示意","source":"ImageGen · 本站示例","features":["右侧弯折板露出灰色表皮、浅褐颗粒层与深色支撑件。","左侧卷材和右侧断面的浅褐底上都有深色碎斑。"],"keywords":["边缘露层","颗粒断面"]},{"id":"设计作品/雾岸座舱","title":"雾岸座舱","url":"posts/%E8%AE%BE%E8%AE%A1%E4%BD%9C%E5%93%81/%E9%9B%BE%E5%B2%B8%E5%BA%A7%E8%88%B1/","category":"设计作品","date":"2026-10-03","dateLabel":"2026.10.03","precision":"day","styleId":"S03","image":"content-files/%E8%AE%BE%E8%AE%A1%E4%BD%9C%E5%93%81/%E6%A0%B7%E7%89%87/%E9%9B%BE%E5%B2%B8%E5%BA%A7%E8%88%B1.webp","alt":"以雾蓝织物和暖灰饰面构成的座舱概念","reason":"车门和仪表板上的长条色面划分空间，灰蓝与深灰相邻。","imageType":"座舱概念示意","source":"ImageGen · 本站示例","features":["门板的雾蓝横带夹在深色窗沿与下方灰色区域之间。","前排座椅、门板和中控台的灰蓝、浅灰与深灰层层展开。"],"keywords":["水平分色","冷灰叠层"]},{"id":"设计师手记/光线观察簿","title":"光线观察簿","url":"posts/%E8%AE%BE%E8%AE%A1%E5%B8%88%E6%89%8B%E8%AE%B0/%E5%85%89%E7%BA%BF%E8%A7%82%E5%AF%9F%E7%B0%BF/","category":"设计师手记","date":"2026-10-17","dateLabel":"2026.10.17","precision":"day","styleId":"S03","image":"content-files/%E8%AE%BE%E8%AE%A1%E5%B8%88%E6%89%8B%E8%AE%B0/%E6%A0%B7%E7%89%87/%E4%BE%A7%E5%85%89%E8%89%B2%E6%A0%B7.webp","alt":"暖色侧光掠过灰米色与蜂蜜色织物","reason":"米灰到蜂蜜色的三块样片平行排列，同一投影横跨各色面。","imageType":"光照色样示意","source":"ImageGen · 本站示例","features":["左侧米色织面、中央浅米灰与右侧蜂蜜色并排。","枝叶投影越过色样边缘，连续的影线在各底色上可追踪。"],"keywords":["暖色并置","明暗交界"]},{"id":"工艺实验/金属的表情","title":"金属的表情","url":"posts/%E5%B7%A5%E8%89%BA%E5%AE%9E%E9%AA%8C/%E9%87%91%E5%B1%9E%E7%9A%84%E8%A1%A8%E6%83%85/","category":"工艺实验","date":"2026-10-28","dateLabel":"2026.10.28","precision":"day","styleId":"S01","image":"content-files/%E5%B7%A5%E8%89%BA%E5%AE%9E%E9%AA%8C/%E6%A0%B7%E7%89%87/%E6%8B%89%E4%B8%9D%E6%96%B9%E5%90%91.webp","alt":"三块铝合金试片在侧光下呈现不同方向的拉丝纹","reason":"同形金属试片保留轮廓差异很小的边界，纹向成为辨认三者的线索。","imageType":"金属饰面示意","source":"ImageGen · 本站示例","features":["左块纹线横行，右块接近竖直，长边提供方向参照。","中间试片的斜向亮带跨过细纹，与两侧亮面不同。"],"keywords":["纹向","斜向亮带"]},{"id":"材料研究/织物/再生织物档案","title":"再生织物档案","url":"posts/%E6%9D%90%E6%96%99%E7%A0%94%E7%A9%B6/%E7%BB%87%E7%89%A9/%E5%86%8D%E7%94%9F%E7%BB%87%E7%89%A9%E6%A1%A3%E6%A1%88/","category":"材料研究","date":"2026-11-09","dateLabel":"2026.11.09","precision":"day","styleId":"S02","image":"content-files/%E6%9D%90%E6%96%99%E7%A0%94%E7%A9%B6/%E7%BB%87%E7%89%A9/%E6%A0%B7%E7%89%87/%E7%BB%87%E7%89%A9%E8%83%8C%E9%9D%A2.webp","alt":"固定在样片卡上的绿色织物与散开的经纬纱","reason":"布角翻开并散出纱线，可对照正面的密织层和背面的网格。","imageType":"织物结构示意","source":"ImageGen · 本站示例","features":["右下角翻起，橄榄绿色面层下露出浅色方格背网。","面层有相互垂直的纱线，散边让单根纱的走向可见。"],"keywords":["边缘露层","纹向"]},{"id":"设计作品/赤陶之境","title":"赤陶之境","url":"posts/%E8%AE%BE%E8%AE%A1%E4%BD%9C%E5%93%81/%E8%B5%A4%E9%99%B6%E4%B9%8B%E5%A2%83/","category":"设计作品","date":"2026-11-18","dateLabel":"2026.11.18","precision":"day","styleId":"S03","image":"content-files/%E8%AE%BE%E8%AE%A1%E4%BD%9C%E5%93%81/%E6%A0%B7%E7%89%87/%E8%B5%A4%E9%99%B6%E9%85%8D%E8%89%B2.webp","alt":"陶片、烟褐皮革与暖灰布面的座舱配色组合","reason":"赤陶、烟褐与灰米色以整片样材相接，综合色彩可在交界处比较。","imageType":"配色组合示意","source":"ImageGen · 本站示例","features":["红褐陶片紧邻棕红皮样与灰米织面，颗粒、光泽和织纹并置。","棕红皮样的下沿压住灰米布面，裁边显出两种材料的前后关系。"],"keywords":["暖色并置","边缘露层"]},{"id":"设计师手记/以材质为语言","title":"以材质为语言","url":"posts/%E8%AE%BE%E8%AE%A1%E5%B8%88%E6%89%8B%E8%AE%B0/%E4%BB%A5%E6%9D%90%E8%B4%A8%E4%B8%BA%E8%AF%AD%E8%A8%80/","category":"设计师手记","date":"2026-11-26","dateLabel":"2026.11.26","precision":"day","styleId":"","image":"content-files/%E8%AE%BE%E8%AE%A1%E5%B8%88%E6%89%8B%E8%AE%B0/%E6%A0%B7%E7%89%87/%E8%AE%BE%E8%AE%A1%E6%89%8B%E7%A8%BF.webp","alt":"门板轮廓手稿与酒红织物样片","reason":"门板线稿与酒红样布记录选材过程，图中缺少可对照的成套表面方案。","imageType":"设计手稿示意","source":"ImageGen · 本站示例","features":[],"keywords":[]}],"commonKeywords":[{"keyword":"明暗交界","feature":"相邻亮面与暗面让表面起伏或投影轮廓可见。","recordIds":["工艺实验/绗缝的尺度","设计师手记/光线观察簿"]},{"keyword":"纹向","feature":"连续的细线显出材料主方向，可沿边缘追踪其走向。","recordIds":["工艺实验/金属的表情","材料研究/织物/再生织物档案"]},{"keyword":"边缘露层","feature":"上层终止的边界露出下方材料，可以沿边辨认叠放次序。","recordIds":["材料研究/软木触感笔记","材料研究/织物/再生织物档案","设计作品/赤陶之境"]}]}}</script>
+  <script defer src="./library.js"></script>
 </head>
 <body>
+  <a class="skip" href="#collection">跳至馆藏书架</a>
+  <header class="topbar"><div class="wrap topbar-inner">
+    <a class="brand" href="./index.html" aria-label="材质书房首页"><img width="41" height="41" src="./images/brand.svg" alt=""><span><strong>材质书房</strong><small lang="en">CMF LIBRARY</small></span></a>
+    <nav class="primary" aria-label="主导航">
+      <a class="nav-link is-current" id="library-nav" href="./index.html" aria-current="page">图书馆</a>
+      <a class="nav-link" href="./studies.html">研究图板</a>
+      <a class="nav-link" id="bookmarks-nav" href="?tab=bookmarks#collection">我的书签</a>
+      <button class="nav-link" id="about-open" type="button">关于书房</button>
+    </nav>
+    <button id="search-open" class="search-open" type="button" aria-haspopup="dialog" aria-label="搜索馆藏"><i data-icon="search"></i><span>搜索馆藏</span><kbd>⌘ K</kbd></button>
+  </div></header>
   <main>
-    <div class="status"><span class="dot" aria-hidden="true"></span> HTML PAGE LOADED</div>
-    <h1>Hello World.</h1>
-    <p>部署测试页面已成功加载。如果你能看到这个页面，说明 HTML 已正常访问。</p>
-    <dl>
-      <dt>当前访问地址</dt><dd id="url">等待 JavaScript 执行</dd>
-      <dt>页面加载时间（本地时间）</dt><dd id="time">等待 JavaScript 执行</dd>
-      <dt>JavaScript 状态</dt><dd id="js">尚未检测</dd>
-    </dl>
-    <button id="test" type="button">测试 JavaScript 交互</button>
-    <p id="result" role="status">点击按钮进行测试</p>
-    <noscript><p>当前浏览器未启用 JavaScript。</p></noscript>
-    <footer>DEPLOYMENT TEST / V1.0</footer>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="hero-kicker" lang="en">Color, Material &amp; Finish</p>
+        <h1 id="hero-title"><span>色彩与材质</span><span>设计图书馆</span></h1>
+        <p class="hero-description">一位新能源汽车色彩面料设计师的书房。<br>从座舱配色、材料样片到表面工艺。</p>
+        <div class="hero-actions">
+          <a href="#collection" class="hero-button" id="browse"><i data-icon="book"></i>浏览馆藏</a>
+          <a href="./studies.html" class="study-link">查看研究图板</a>
+        </div>
+      </div>
+      <section id="spotlight" class="spotlight" aria-label="馆藏选读">
+        <div class="spotlight-images" id="spotlight-images">
+          <img class="spotlight-fallback" src="./images/library-still-life.jpg" alt="叠放的色彩、材质与表面设计样本册">
+        </div>
+        <div class="spotlight-bar" id="spotlight-bar" hidden>
+          <span class="spotlight-index-label">馆藏选读</span>
+          <span id="spotlight-status" class="spotlight-status" aria-live="polite"></span>
+          <div class="spotlight-pager" id="spotlight-pager">
+            <button type="button" id="spotlight-prev" aria-label="上一组馆藏选读"><i data-icon="prev"></i></button>
+            <span id="spotlight-position" aria-hidden="true"></span>
+            <button type="button" id="spotlight-next" aria-label="下一组馆藏选读"><i data-icon="next"></i></button>
+          </div>
+        </div>
+      </section>
+    </section>
+    <nav class="style-index wrap" id="style-index" aria-label="按风格进入研究图板" hidden>
+      <span class="index-label">风格索引 <small lang="en">STYLE INDEX</small></span>
+      <div id="style-links"></div>
+    </nav>
+    <section id="collection" class="collection wrap" aria-labelledby="collection-title">
+      <div class="collection-heading"><div class="heading-text"><h2 id="collection-title">馆藏书架</h2><span class="title-gloss" lang="en">Book Collection</span></div>
+        <div class="view-switch" role="group" aria-label="展示方式"><button type="button" id="shelf-view" aria-pressed="true"><i data-icon="shelf"></i>书架</button><button type="button" id="list-view" aria-pressed="false"><i data-icon="list"></i>列表</button></div>
+      </div>
+      <div class="toolbar"><div id="categories" class="categories" role="group" aria-label="按书架分类筛选"></div><span class="total" id="total" aria-live="polite"></span></div>
+      <div id="subcategories" class="subcategories" hidden></div>
+      <div id="holdings"><p class="loading">正在整理书架…</p></div>
+      <noscript><p>请启用 JavaScript 浏览交互书架，或从<a href="./contents.html">静态目录</a>直接阅读。</p></noscript>
+    </section>
   </main>
-  <script>
-    document.getElementById('url').textContent = window.location.href;
-    document.getElementById('time').textContent = new Date().toLocaleString('zh-CN');
-    document.getElementById('js').textContent = '运行正常 ✓';
-    let count = 0;
-    document.getElementById('test').addEventListener('click', function () {
-      count += 1;
-      document.getElementById('result').textContent = '交互测试成功！已点击 ' + count + ' 次。';
-    });
-  </script>
+  <footer><div class="wrap footer-inner"><span><img src="./images/brand.svg" height="22" width="22" alt="">材质书房</span><span lang="en">Color, Material &amp; Finish Library</span></div></footer>
+  <dialog id="search-dialog" aria-labelledby="search-title">
+    <div class="modal-head"><h2 id="search-title">搜索馆藏</h2><button class="round-action" type="button" data-close aria-label="关闭搜索"><i data-icon="x"></i></button></div>
+    <label class="search-input"><i data-icon="search"></i><input type="search" id="search-field" placeholder="输入书名、分类或材料关键词…" autocomplete="off" aria-label="搜索关键词"></label>
+    <div id="search-results"></div>
+  </dialog>
+  <dialog id="about-dialog" aria-labelledby="about-title">
+    <button class="round-action about-close" type="button" data-close aria-label="关闭关于书房"><i data-icon="x"></i></button>
+    <img class="about-photo" src="./images/library-still-life.jpg" loading="lazy" alt="色彩与材料样本册">
+    <div class="about-body"><h2 id="about-title">关于材质书房</h2>
+      <p>这间书房收藏新能源汽车 CMF 设计中的观察、作品与实验。CMF 代表 Color、Material 和 Finish，分别指色彩、材料与表面工艺。</p>
+      <p>你可以从一本手记认识设计师，也可以沿着织物、皮革和金属的线索，阅读一套座舱方案如何从样片走向细节。</p>
+      <a id="about-profile" class="hero-button" href="#collection"><i data-icon="book"></i>翻开设计师手记</a>
+    </div>
+  </dialog>
 </body>
 </html>
