@@ -1,0 +1,3 @@
+name = "shaynehoo-web"
+pages_build_output_dir = "./cmf-library/dist"
+compatibility_date = "2026-01-01"

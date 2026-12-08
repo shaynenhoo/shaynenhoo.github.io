@@ -1,0 +1,47 @@
+name: Deploy CMF Library to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Build and verify static site
+        run: bash ./build.command
+      - name: Check local links and assets under the Pages project path
+        run: python3 .github/scripts/check-pages.py
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: cmf-library/dist
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Publish library
+        id: publish
+        uses: actions/deploy-pages@v5

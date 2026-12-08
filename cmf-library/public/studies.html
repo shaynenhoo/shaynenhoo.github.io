@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8f7f3">
+  <meta name="description" content="材质书房研究图板，按文章发表时间比较 CMF 样片中的线向、肌理与色域。">
+  <title>CMF 风格研究图板 · 材质书房</title>
+  <link rel="icon" href="./images/brand.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./studies.css">
+  <script id="catalog-data" type="application/json"></script>
+  <script defer src="./studies.js"></script>
+</head>
+<body>
+  <a class="skip" href="#plate-view">跳至当前图板</a>
+  <header class="mast">
+    <div class="mast-inner">
+      <a class="brand" href="./index.html" aria-label="材质书房首页"><img src="./images/brand.svg" width="39" height="39" alt=""><span><strong>材质书房</strong><small lang="en">CMF LIBRARY</small></span></a>
+      <nav aria-label="主导航"><a href="./index.html#collection">馆藏书架</a><a href="./studies.html" aria-current="page">研究图板</a></nav>
+    </div>
+  </header>
+  <main>
+    <div class="report-head">
+      <p class="eyebrow" lang="en">CMF RESEARCH ATLAS</p>
+      <h1>风格研究图板</h1>
+      <p>沿文章发表时间，比较材料样片中的纹理、光影与色彩关系。</p>
+    </div>
+    <nav class="index" id="board-index" aria-label="图板目录"></nav>
+    <div id="plate-view" class="sheet" tabindex="-1" aria-label="当前研究图板"><p class="loading">正在整理研究图板…</p></div>
+    <div class="viewer-foot">
+      <p id="page-status" aria-live="polite"></p>
+      <div class="viewer-actions">
+        <button id="previous" type="button">上一页</button>
+        <button id="next" type="button">下一页</button>
+        <a id="original" href="?export=1#overview" target="_blank" rel="noopener">原幅查看<span aria-hidden="true"> ↗</span></a>
+      </div>
+    </div>
+    <noscript><p class="notice">请启用 JavaScript 打开交互图板，或从<a href="./contents.html">图书目录</a>查看各篇原文。</p></noscript>
+  </main>
+</body>
+</html>

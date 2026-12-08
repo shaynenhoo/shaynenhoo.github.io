@@ -1,0 +1,415 @@
+{
+  "title": "材质书房 · CMF 风格研究图板",
+  "snapshotDate": "2026-12-04",
+  "canvas": {
+    "width": 3840,
+    "height": 1080
+  },
+  "dateBasis": "按文章发布日期排序，节点间距不代表时长。日期保留原文精度。",
+  "styles": [
+    {
+      "id": "S01",
+      "name": "线向·节律",
+      "color": "#885260",
+      "definition": "让重复线迹的走向或间距成为表面的主要图形。",
+      "features": [
+        "平行或交叉的细线成组重复",
+        "换向或改变间距后，纹面的节奏随之改变"
+      ],
+      "keywords": [
+        "线距渐密",
+        "明暗交界",
+        "纹向",
+        "斜向亮带"
+      ]
+    },
+    {
+      "id": "S02",
+      "name": "肌理·露层",
+      "color": "#657254",
+      "definition": "在样片边缘打开表面，露出颗粒、纱线或支撑层。",
+      "features": [
+        "表层与剖面或反面同时入画",
+        "边缘显出大面上不易辨认的构造"
+      ],
+      "keywords": [
+        "边缘露层",
+        "颗粒断面",
+        "纹向"
+      ]
+    },
+    {
+      "id": "S03",
+      "name": "色域·分层",
+      "color": "#9b6749",
+      "definition": "以相邻的成片色域组织明度和冷暖，交界处保留材质差异。",
+      "features": [
+        "连续色面之间有清楚的交界",
+        "相邻部位的明度或冷暖形成层次"
+      ],
+      "keywords": [
+        "水平分色",
+        "冷灰叠层",
+        "暖色并置",
+        "明暗交界",
+        "边缘露层"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "id": "overview",
+      "png": "01-风格时间总览.png",
+      "web": "../../dist/studies.html#overview",
+      "articleIds": [
+        "工艺实验/绗缝的尺度",
+        "工艺实验/金属的表情",
+        "材料研究/软木触感笔记",
+        "材料研究/织物/再生织物档案",
+        "设计作品/雾岸座舱",
+        "设计师手记/光线观察簿",
+        "设计作品/赤陶之境",
+        "设计师手记/以材质为语言"
+      ]
+    },
+    {
+      "number": 2,
+      "id": "S01",
+      "png": "02-S01-线向·节律.png",
+      "web": "../../dist/studies.html#S01",
+      "articleIds": [
+        "工艺实验/绗缝的尺度",
+        "工艺实验/金属的表情"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "S02",
+      "png": "03-S02-肌理·露层.png",
+      "web": "../../dist/studies.html#S02",
+      "articleIds": [
+        "材料研究/软木触感笔记",
+        "材料研究/织物/再生织物档案"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "S03",
+      "png": "04-S03-色域·分层.png",
+      "web": "../../dist/studies.html#S03",
+      "articleIds": [
+        "设计作品/雾岸座舱",
+        "设计师手记/光线观察簿",
+        "设计作品/赤陶之境"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "pending",
+      "png": "05-待归类手稿.png",
+      "web": "../../dist/studies.html#pending",
+      "articleIds": [
+        "设计师手记/以材质为语言"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "summary",
+      "png": "06-风格特征与关键词.png",
+      "web": "../../dist/studies.html#summary",
+      "articleIds": [
+        "工艺实验/绗缝的尺度",
+        "工艺实验/金属的表情",
+        "材料研究/软木触感笔记",
+        "材料研究/织物/再生织物档案",
+        "设计作品/雾岸座舱",
+        "设计作品/赤陶之境",
+        "设计师手记/光线观察簿"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "id": "工艺实验/绗缝的尺度",
+      "title": "绗缝的尺度",
+      "articleDate": "2026-09-06",
+      "datePrecision": "day",
+      "style": "S01",
+      "reason": "三块同色样片改变菱格间距，可以沿针线数出疏密变化。",
+      "evidence": [
+        {
+          "keyword": "线距渐密",
+          "observation": "酒红菱格从左到右收窄，同一宽度内出现更多交点。"
+        },
+        {
+          "keyword": "明暗交界",
+          "observation": "缝线压入的位置偏暗，格内隆起的两侧呈现浅亮面。"
+        }
+      ],
+      "markdown": "../../content/工艺实验/绗缝的尺度.md",
+      "article": "../../dist/posts/工艺实验/绗缝的尺度/index.html",
+      "image": {
+        "file": "../../content/工艺实验/样片/绗缝间距.webp",
+        "source": "ImageGen · 本站示例",
+        "type": "绗缝试样示意",
+        "caption": "三块绗缝间距不同的深紫色面料试样",
+        "width": 539,
+        "height": 358
+      },
+      "pages": [
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "id": "材料研究/软木触感笔记",
+      "title": "软木触感笔记",
+      "articleDate": "2026-09-21",
+      "datePrecision": "day",
+      "style": "S02",
+      "reason": "卷材与弯折件并置，颗粒层在饰板切口处仍可追踪。",
+      "evidence": [
+        {
+          "keyword": "边缘露层",
+          "observation": "右侧弯折板露出灰色表皮、浅褐颗粒层与深色支撑件。"
+        },
+        {
+          "keyword": "颗粒断面",
+          "observation": "左侧卷材和右侧断面的浅褐底上都有深色碎斑。"
+        }
+      ],
+      "markdown": "../../content/材料研究/软木触感笔记.md",
+      "article": "../../dist/posts/材料研究/软木触感笔记/index.html",
+      "image": {
+        "file": "../../content/材料研究/样片/软木截面.webp",
+        "source": "ImageGen · 本站示例",
+        "type": "饰板截面示意",
+        "caption": "薄软木卷材与饰板截面样件",
+        "width": 539,
+        "height": 358
+      },
+      "pages": [
+        1,
+        3,
+        6
+      ]
+    },
+    {
+      "id": "设计作品/雾岸座舱",
+      "title": "雾岸座舱",
+      "articleDate": "2026-10-03",
+      "datePrecision": "day",
+      "style": "S03",
+      "reason": "车门和仪表板上的长条色面划分空间，灰蓝与深灰相邻。",
+      "evidence": [
+        {
+          "keyword": "水平分色",
+          "observation": "门板的雾蓝横带夹在深色窗沿与下方灰色区域之间。"
+        },
+        {
+          "keyword": "冷灰叠层",
+          "observation": "前排座椅、门板和中控台的灰蓝、浅灰与深灰层层展开。"
+        }
+      ],
+      "markdown": "../../content/设计作品/雾岸座舱.md",
+      "article": "../../dist/posts/设计作品/雾岸座舱/index.html",
+      "image": {
+        "file": "../../content/设计作品/样片/雾岸座舱.webp",
+        "source": "ImageGen · 本站示例",
+        "type": "座舱概念示意",
+        "caption": "以雾蓝织物和暖灰饰面构成的座舱概念",
+        "width": 539,
+        "height": 358
+      },
+      "pages": [
+        1,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "设计师手记/光线观察簿",
+      "title": "光线观察簿",
+      "articleDate": "2026-10-17",
+      "datePrecision": "day",
+      "style": "S03",
+      "reason": "米灰到蜂蜜色的三块样片平行排列，同一投影横跨各色面。",
+      "evidence": [
+        {
+          "keyword": "暖色并置",
+          "observation": "左侧米色织面、中央浅米灰与右侧蜂蜜色并排。"
+        },
+        {
+          "keyword": "明暗交界",
+          "observation": "枝叶投影越过色样边缘，连续的影线在各底色上可追踪。"
+        }
+      ],
+      "markdown": "../../content/设计师手记/光线观察簿.md",
+      "article": "../../dist/posts/设计师手记/光线观察簿/index.html",
+      "image": {
+        "file": "../../content/设计师手记/样片/侧光色样.webp",
+        "source": "ImageGen · 本站示例",
+        "type": "光照色样示意",
+        "caption": "暖色侧光掠过灰米色与蜂蜜色织物",
+        "width": 539,
+        "height": 358
+      },
+      "pages": [
+        1,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "工艺实验/金属的表情",
+      "title": "金属的表情",
+      "articleDate": "2026-10-28",
+      "datePrecision": "day",
+      "style": "S01",
+      "reason": "同形金属试片保留轮廓差异很小的边界，纹向成为辨认三者的线索。",
+      "evidence": [
+        {
+          "keyword": "纹向",
+          "observation": "左块纹线横行，右块接近竖直，长边提供方向参照。"
+        },
+        {
+          "keyword": "斜向亮带",
+          "observation": "中间试片的斜向亮带跨过细纹，与两侧亮面不同。"
+        }
+      ],
+      "markdown": "../../content/工艺实验/金属的表情.md",
+      "article": "../../dist/posts/工艺实验/金属的表情/index.html",
+      "image": {
+        "file": "../../content/工艺实验/样片/拉丝方向.webp",
+        "source": "ImageGen · 本站示例",
+        "type": "金属饰面示意",
+        "caption": "三块铝合金试片在侧光下呈现不同方向的拉丝纹",
+        "width": 539,
+        "height": 358
+      },
+      "pages": [
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "id": "材料研究/织物/再生织物档案",
+      "title": "再生织物档案",
+      "articleDate": "2026-11-09",
+      "datePrecision": "day",
+      "style": "S02",
+      "reason": "布角翻开并散出纱线，可对照正面的密织层和背面的网格。",
+      "evidence": [
+        {
+          "keyword": "边缘露层",
+          "observation": "右下角翻起，橄榄绿色面层下露出浅色方格背网。"
+        },
+        {
+          "keyword": "纹向",
+          "observation": "面层有相互垂直的纱线，散边让单根纱的走向可见。"
+        }
+      ],
+      "markdown": "../../content/材料研究/织物/再生织物档案.md",
+      "article": "../../dist/posts/材料研究/织物/再生织物档案/index.html",
+      "image": {
+        "file": "../../content/材料研究/织物/样片/织物背面.webp",
+        "source": "ImageGen · 本站示例",
+        "type": "织物结构示意",
+        "caption": "固定在样片卡上的绿色织物与散开的经纬纱",
+        "width": 539,
+        "height": 358
+      },
+      "pages": [
+        1,
+        3,
+        6
+      ]
+    },
+    {
+      "id": "设计作品/赤陶之境",
+      "title": "赤陶之境",
+      "articleDate": "2026-11-18",
+      "datePrecision": "day",
+      "style": "S03",
+      "reason": "赤陶、烟褐与灰米色以整片样材相接，综合色彩可在交界处比较。",
+      "evidence": [
+        {
+          "keyword": "暖色并置",
+          "observation": "红褐陶片紧邻棕红皮样与灰米织面，颗粒、光泽和织纹并置。"
+        },
+        {
+          "keyword": "边缘露层",
+          "observation": "棕红皮样的下沿压住灰米布面，裁边显出两种材料的前后关系。"
+        }
+      ],
+      "markdown": "../../content/设计作品/赤陶之境.md",
+      "article": "../../dist/posts/设计作品/赤陶之境/index.html",
+      "image": {
+        "file": "../../content/设计作品/样片/赤陶配色.webp",
+        "source": "ImageGen · 本站示例",
+        "type": "配色组合示意",
+        "caption": "陶片、烟褐皮革与暖灰布面的座舱配色组合",
+        "width": 539,
+        "height": 358
+      },
+      "pages": [
+        1,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "设计师手记/以材质为语言",
+      "title": "以材质为语言",
+      "articleDate": "2026-11-26",
+      "datePrecision": "day",
+      "style": null,
+      "reason": "门板线稿与酒红样布记录选材过程，图中缺少可对照的成套表面方案。",
+      "evidence": [],
+      "markdown": "../../content/设计师手记/以材质为语言.md",
+      "article": "../../dist/posts/设计师手记/以材质为语言/index.html",
+      "image": {
+        "file": "../../content/设计师手记/样片/设计手稿.webp",
+        "source": "ImageGen · 本站示例",
+        "type": "设计手稿示意",
+        "caption": "门板轮廓手稿与酒红织物样片",
+        "width": 539,
+        "height": 358
+      },
+      "pages": [
+        1,
+        5
+      ]
+    }
+  ],
+  "sharedKeywords": [
+    {
+      "keyword": "明暗交界",
+      "feature": "相邻亮面与暗面让表面起伏或投影轮廓可见。",
+      "recordIds": [
+        "工艺实验/绗缝的尺度",
+        "设计师手记/光线观察簿"
+      ]
+    },
+    {
+      "keyword": "纹向",
+      "feature": "连续的细线显出材料主方向，可沿边缘追踪其走向。",
+      "recordIds": [
+        "工艺实验/金属的表情",
+        "材料研究/织物/再生织物档案"
+      ]
+    },
+    {
+      "keyword": "边缘露层",
+      "feature": "上层终止的边界露出下方材料，可以沿边辨认叠放次序。",
+      "recordIds": [
+        "材料研究/软木触感笔记",
+        "材料研究/织物/再生织物档案",
+        "设计作品/赤陶之境"
+      ]
+    }
+  ]
+}

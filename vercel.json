@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm ci --prefix cmf-library --no-audit --no-fund",
+  "buildCommand": "npm --prefix cmf-library run build",
+  "outputDirectory": "cmf-library/dist"
+}

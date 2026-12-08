@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8f7f3">
+  <meta name="description" content="材质书房是一座新能源汽车 CMF 设计图书馆，收藏色彩、材料与工艺研究、座舱作品与设计师手记。">
+  <title>材质书房 · CMF 设计图书馆</title>
+  <link rel="icon" href="./images/brand.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./library.css">
+  <script id="catalog-data" type="application/json"></script>
+  <script defer src="./library.js"></script>
+</head>
+<body>
+  <a class="skip" href="#collection">跳至馆藏书架</a>
+  <header class="topbar"><div class="wrap topbar-inner">
+    <a class="brand" href="./index.html" aria-label="材质书房首页"><img width="41" height="41" src="./images/brand.svg" alt=""><span><strong>材质书房</strong><small lang="en">CMF LIBRARY</small></span></a>
+    <nav class="primary" aria-label="主导航">
+      <a class="nav-link is-current" id="library-nav" href="./index.html" aria-current="page">图书馆</a>
+      <a class="nav-link" href="./studies.html">研究图板</a>
+      <a class="nav-link" id="bookmarks-nav" href="?tab=bookmarks#collection">我的书签</a>
+      <button class="nav-link" id="about-open" type="button">关于书房</button>
+    </nav>
+    <button id="search-open" class="search-open" type="button" aria-haspopup="dialog" aria-label="搜索馆藏"><i data-icon="search"></i><span>搜索馆藏</span><kbd>⌘ K</kbd></button>
+  </div></header>
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="hero-kicker" lang="en">Color, Material &amp; Finish</p>
+        <h1 id="hero-title"><span>色彩与材质</span><span>设计图书馆</span></h1>
+        <p class="hero-description">一位新能源汽车色彩面料设计师的书房。<br>从座舱配色、材料样片到表面工艺。</p>
+        <div class="hero-actions">
+          <a href="#collection" class="hero-button" id="browse"><i data-icon="book"></i>浏览馆藏</a>
+          <a href="./studies.html" class="study-link">查看研究图板</a>
+        </div>
+      </div>
+      <section id="spotlight" class="spotlight" aria-label="馆藏选读">
+        <div class="spotlight-images" id="spotlight-images">
+          <img class="spotlight-fallback" src="./images/library-still-life.jpg" alt="叠放的色彩、材质与表面设计样本册">
+        </div>
+        <div class="spotlight-bar" id="spotlight-bar" hidden>
+          <span class="spotlight-index-label">馆藏选读</span>
+          <span id="spotlight-status" class="spotlight-status" aria-live="polite"></span>
+          <div class="spotlight-pager" id="spotlight-pager">
+            <button type="button" id="spotlight-prev" aria-label="上一组馆藏选读"><i data-icon="prev"></i></button>
+            <span id="spotlight-position" aria-hidden="true"></span>
+            <button type="button" id="spotlight-next" aria-label="下一组馆藏选读"><i data-icon="next"></i></button>
+          </div>
+        </div>
+      </section>
+    </section>
+    <nav class="style-index wrap" id="style-index" aria-label="按风格进入研究图板" hidden>
+      <span class="index-label">风格索引 <small lang="en">STYLE INDEX</small></span>
+      <div id="style-links"></div>
+    </nav>
+    <section id="collection" class="collection wrap" aria-labelledby="collection-title">
+      <div class="collection-heading"><div class="heading-text"><h2 id="collection-title">馆藏书架</h2><span class="title-gloss" lang="en">Book Collection</span></div>
+        <div class="view-switch" role="group" aria-label="展示方式"><button type="button" id="shelf-view" aria-pressed="true"><i data-icon="shelf"></i>书架</button><button type="button" id="list-view" aria-pressed="false"><i data-icon="list"></i>列表</button></div>
+      </div>
+      <div class="toolbar"><div id="categories" class="categories" role="group" aria-label="按书架分类筛选"></div><span class="total" id="total" aria-live="polite"></span></div>
+      <div id="subcategories" class="subcategories" hidden></div>
+      <div id="holdings"><p class="loading">正在整理书架…</p></div>
+      <noscript><p>请启用 JavaScript 浏览交互书架，或从<a href="./contents.html">静态目录</a>直接阅读。</p></noscript>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span><img src="./images/brand.svg" height="22" width="22" alt="">材质书房</span><span lang="en">Color, Material &amp; Finish Library</span></div></footer>
+  <dialog id="search-dialog" aria-labelledby="search-title">
+    <div class="modal-head"><h2 id="search-title">搜索馆藏</h2><button class="round-action" type="button" data-close aria-label="关闭搜索"><i data-icon="x"></i></button></div>
+    <label class="search-input"><i data-icon="search"></i><input type="search" id="search-field" placeholder="输入书名、分类或材料关键词…" autocomplete="off" aria-label="搜索关键词"></label>
+    <div id="search-results"></div>
+  </dialog>
+  <dialog id="about-dialog" aria-labelledby="about-title">
+    <button class="round-action about-close" type="button" data-close aria-label="关闭关于书房"><i data-icon="x"></i></button>
+    <img class="about-photo" src="./images/library-still-life.jpg" loading="lazy" alt="色彩与材料样本册">
+    <div class="about-body"><h2 id="about-title">关于材质书房</h2>
+      <p>这间书房收藏新能源汽车 CMF 设计中的观察、作品与实验。CMF 代表 Color、Material 和 Finish，分别指色彩、材料与表面工艺。</p>
+      <p>你可以从一本手记认识设计师，也可以沿着织物、皮革和金属的线索，阅读一套座舱方案如何从样片走向细节。</p>
+      <a id="about-profile" class="hero-button" href="#collection"><i data-icon="book"></i>翻开设计师手记</a>
+    </div>
+  </dialog>
+</body>
+</html>
